@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "ノート",
+    "category": "文房具",
+    "stock": 50,
+    "price": 120
+  },
+  {
+    "id": 2,
+    "name": "ボールペン",
+    "category": "文房具",
+    "stock": 80,
+    "price": 100
+  },
+  {
+    "id": 3,
+    "name": "消しゴム",
+    "category": "文房具",
+    "stock": 40,
+    "price": 90
+  },
+  {
+    "id": 4,
+    "name": "ファイル",
+    "category": "事務用品",
+    "stock": 25,
+    "price": 300
+  },
+  {
+    "id": 5,
+    "name": "はさみ",
+    "category": "事務用品",
+    "stock": 15,
+    "price": 450
+  }
+]
